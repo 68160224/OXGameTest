@@ -13,8 +13,9 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 public class XO01Test {
     
+    //canEdit test
     @Test
-    public void can_oneoneCanChoose_shouldReturnTrue() {
+    public void canEdit_oneoneCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -29,7 +30,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_oneoneCantChoose_shouldReturnTrue() {
+    public void canEdit_oneoneCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -44,7 +45,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_onetwoCanChoose_shouldReturnTrue() {
+    public void canEdit_onetwoCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -59,7 +60,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_onetwoCantChoose_shouldReturnTrue() {
+    public void canEdit_onetwoCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "O", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -74,7 +75,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_onethreeCanChoose_shouldReturnTrue() {
+    public void canEdit_onethreeCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -89,7 +90,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_onethreeCantChoose_shouldReturnTrue() {
+    public void canEdit_onethreeCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "O"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -104,7 +105,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_twooneCanChoose_shouldReturnTrue() {
+    public void canEdit_twooneCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -119,7 +120,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_twooneCantChoose_shouldReturnTrue() {
+    public void canEdit_twooneCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -134,7 +135,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_twotwoCanChoose_shouldReturnTrue() {
+    public void canEdit_twotwoCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -149,7 +150,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_twotwoCantChoose_shouldReturnTrue() {
+    public void canEdit_twotwoCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "X", "-"}, 
                             {"-", "-", "-"}};
@@ -164,7 +165,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_twothreeCanChoose_shouldReturnTrue() {
+    public void canEdit_twothreeCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -179,7 +180,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_twothreeCantChoose_shouldReturnTrue() {
+    public void canEdit_twothreeCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "X"}, 
                             {"-", "-", "-"}};
@@ -194,7 +195,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_threeoneCanChoose_shouldReturnTrue() {
+    public void canEdit_threeoneCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -209,7 +210,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_threeoneCantChoose_shouldReturnTrue() {
+    public void canEdit_threeoneCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "-"}, 
                             {"X", "-", "-"}};
@@ -224,7 +225,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_threetwoCanChoose_shouldReturnTrue() {
+    public void canEdit_threetwoCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -239,7 +240,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_threetwoCantChoose_shouldReturnTrue() {
+    public void canEdit_threetwoCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "-"}, 
                             {"X", "O", "-"}};
@@ -254,7 +255,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_threethreeCanChoose_shouldReturnTrue() {
+    public void canEdit_threethreeCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
@@ -269,7 +270,7 @@ public class XO01Test {
     }
     
     @Test
-    public void can_threethreeCantChoose_shouldReturnTrue() {
+    public void canEdit_threethreeCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "-"}, 
                             {"X", "-", "O"}};
