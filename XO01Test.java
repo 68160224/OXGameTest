@@ -15,12 +15,12 @@ public class XO01Test {
     
     //canEdit test
     @Test
-    public void canEdit_oneoneCanChoose_shouldReturnTrue() {
+    public void canEdit_zeroZeroCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 1;
-        int col = 1;
+        int row = 0;
+        int col = 0;
         
         boolean expected = true;
         
@@ -30,12 +30,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_oneoneCantChoose_shouldReturnTrue() {
+    public void canEdit_zeroZeroCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 1;
-        int col = 1;
+        int row = 0;
+        int col = 0;
         
         boolean expected = false;
         
@@ -45,12 +45,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_onetwoCanChoose_shouldReturnTrue() {
+    public void canEdit_zeroOneCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 1;
-        int col = 2;
+        int row = 0;
+        int col = 1;
         
         boolean expected = true;
         
@@ -60,12 +60,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_onetwoCantChoose_shouldReturnTrue() {
+    public void canEdit_zeroOneCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "O", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 1;
-        int col = 2;
+        int row = 0;
+        int col = 1;
         
         boolean expected = false;
         
@@ -75,12 +75,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_onethreeCanChoose_shouldReturnTrue() {
+    public void canEdit_zeroTwoCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 1;
-        int col = 3;
+        int row = 0;
+        int col = 2;
         
         boolean expected = true;
         
@@ -90,12 +90,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_onethreeCantChoose_shouldReturnTrue() {
+    public void canEdit_zeroTwoCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "O"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 1;
-        int col = 3;
+        int row = 0;
+        int col = 2;
         
         boolean expected = false;
         
@@ -105,12 +105,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_twooneCanChoose_shouldReturnTrue() {
+    public void canEdit_oneZeroCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 2;
-        int col = 1;
+        int row = 1;
+        int col = 0;
         
         boolean expected = true;
         
@@ -120,12 +120,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_twooneCantChoose_shouldReturnTrue() {
+    public void canEdit_oneZeroCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 2;
-        int col = 1;
+        int row = 1;
+        int col = 0;
         
         boolean expected = false;
         
@@ -135,12 +135,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_twotwoCanChoose_shouldReturnTrue() {
+    public void canEdit_oneOneCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 2;
-        int col = 2;
+        int row = 1;
+        int col = 1;
         
         boolean expected = true;
         
@@ -150,12 +150,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_twotwoCantChoose_shouldReturnTrue() {
+    public void canEdit_oneOneCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "X", "-"}, 
                             {"-", "-", "-"}};
-        int row = 2;
-        int col = 2;
+        int row = 1;
+        int col = 1;
         
         boolean expected = false;
         
@@ -165,12 +165,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_twothreeCanChoose_shouldReturnTrue() {
+    public void canEdit_oneTwoCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 2;
-        int col = 3;
+        int row = 1;
+        int col = 2;
         
         boolean expected = true;
         
@@ -180,12 +180,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_twothreeCantChoose_shouldReturnTrue() {
+    public void canEdit_oneTwoCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "X"}, 
                             {"-", "-", "-"}};
-        int row = 2;
-        int col = 3;
+        int row = 1;
+        int col = 2;
         
         boolean expected = false;
         
@@ -195,12 +195,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_threeoneCanChoose_shouldReturnTrue() {
+    public void canEdit_twoZeroCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 3;
-        int col = 1;
+        int row = 2;
+        int col = 0;
         
         boolean expected = true;
         
@@ -210,11 +210,41 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_threeoneCantChoose_shouldReturnTrue() {
+    public void canEdit_twoZeroCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "-"}, 
                             {"X", "-", "-"}};
-        int row = 3;
+        int row = 2;
+        int col = 0;
+        
+        boolean expected = false;
+        
+        boolean actual = XO01.canEdit(table, row, col);
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void canEdit_twoOneCanChoose_shouldReturnTrue() {
+        String[][] table = {{"-", "-", "-"}, 
+                            {"-", "-", "-"}, 
+                            {"-", "-", "-"}};
+        int row = 2;
+        int col = 1;
+        
+        boolean expected = true;
+        
+        boolean actual = XO01.canEdit(table, row, col);
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void canEdit_twoOneCantChoose_shouldReturnTrue() {
+        String[][] table = {{"X", "-", "-"}, 
+                            {"O", "-", "-"}, 
+                            {"X", "O", "-"}};
+        int row = 2;
         int col = 1;
         
         boolean expected = false;
@@ -225,11 +255,11 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_threetwoCanChoose_shouldReturnTrue() {
+    public void canEdit_twoTwoCanChoose_shouldReturnTrue() {
         String[][] table = {{"-", "-", "-"}, 
                             {"-", "-", "-"}, 
                             {"-", "-", "-"}};
-        int row = 3;
+        int row = 2;
         int col = 2;
         
         boolean expected = true;
@@ -240,42 +270,12 @@ public class XO01Test {
     }
     
     @Test
-    public void canEdit_threetwoCantChoose_shouldReturnTrue() {
-        String[][] table = {{"X", "-", "-"}, 
-                            {"O", "-", "-"}, 
-                            {"X", "O", "-"}};
-        int row = 3;
-        int col = 2;
-        
-        boolean expected = false;
-        
-        boolean actual = XO01.canEdit(table, row, col);
-        
-        assertEquals(expected, actual);
-    }
-    
-    @Test
-    public void canEdit_threethreeCanChoose_shouldReturnTrue() {
-        String[][] table = {{"-", "-", "-"}, 
-                            {"-", "-", "-"}, 
-                            {"-", "-", "-"}};
-        int row = 3;
-        int col = 3;
-        
-        boolean expected = true;
-        
-        boolean actual = XO01.canEdit(table, row, col);
-        
-        assertEquals(expected, actual);
-    }
-    
-    @Test
-    public void canEdit_threethreeCantChoose_shouldReturnTrue() {
+    public void canEdit_twoTwoCantChoose_shouldReturnTrue() {
         String[][] table = {{"X", "-", "-"}, 
                             {"O", "-", "-"}, 
                             {"X", "-", "O"}};
-        int row = 3;
-        int col = 3;
+        int row = 2;
+        int col = 2;
         
         boolean expected = false;
         
@@ -283,4 +283,6 @@ public class XO01Test {
         
         assertEquals(expected, actual);
     }
+    
+    
 }
