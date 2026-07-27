@@ -543,4 +543,61 @@ public class XO01Test {
         
         assertEquals(expected, actual);
     }
+    
+    @Test
+    public void checkWin_FullFill_shouldReturnFalse() {
+        XO01.table = new String[][] {{"O", "O", "X"}, 
+                                     {"X", "X", "O"}, 
+                                     {"O", "X", "O"}};
+        XO01.round = 9;
+        
+        boolean expected = false;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
+    }
+    
+    //result test
+    @Test
+    public void result_XWin_ReturnXWin() {
+        XO01.table = new String[][] {{"-", "-", "X"}, 
+                                     {"O", "-", "X"}, 
+                                     {"O", "O", "X"}};
+        XO01.round = 5;
+        
+        String expected = "X Win!!!";
+        
+        String actual = XO01.result();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void result_OWin_ReturnOWin() {
+        XO01.table = new String[][] {{"X", "-", "-"}, 
+                                     {"-", "X", "-"}, 
+                                     {"O", "O", "O"}};
+        XO01.round = 4;
+        
+        String expected = "O Win!!!";
+        
+        String actual = XO01.result();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void result_Draw_ReturnDraw() {
+        XO01.table = new String[][] {{"O", "O", "X"}, 
+                                     {"X", "X", "O"}, 
+                                     {"O", "X", "O"}};
+        XO01.round = 9;
+        
+        String expected = "DRAW";
+        
+        String actual = XO01.result();
+        
+        assertEquals(expected, actual);
+    }
 }
