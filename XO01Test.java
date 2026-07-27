@@ -127,12 +127,16 @@ public class XO01Test {
     //edit table
     @Test
     public void editTable_OneOneCanEdit_shouldReturnTableHaveOInRowOneColOne() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 1 - 1;
         int col = 1 - 1;
         
-        String[][] expected = {{"O", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        String[][] expected = {{"O", "-", "-"}, 
+                               {"-", "-", "-"}, 
+                               {"-", "-", "-"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -141,7 +145,9 @@ public class XO01Test {
     
     @Test
     public void editTable_OneOneCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"O", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"O", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 1 - 1;
         int col = 1 - 1;
@@ -155,12 +161,16 @@ public class XO01Test {
     
     @Test
     public void editTable_OneTwoCanEdit_shouldReturnTableHaveOInRowOneColTwo() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 1 - 1;
         int col = 2 - 1;
         
-        String[][] expected = {{"-", "O", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        String[][] expected = {{"-", "O", "-"}, 
+                               {"-", "-", "-"}, 
+                               {"-", "-", "-"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -169,7 +179,9 @@ public class XO01Test {
     
     @Test
     public void editTable_OneTwoCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"-", "O", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "O", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 1 - 1;
         int col = 2 - 1;
@@ -183,12 +195,16 @@ public class XO01Test {
     
     @Test
     public void editTable_OneThreeCanEdit_shouldReturnTableHaveOInRowOneColThree() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 1 - 1;
         int col = 3 - 1;
         
-        String[][] expected = {{"-", "-", "O"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        String[][] expected = {{"-", "-", "O"}, 
+                               {"-", "-", "-"}, 
+                               {"-", "-", "-"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -197,7 +213,9 @@ public class XO01Test {
     
     @Test
     public void editTable_OneThreeCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"-", "-", "O"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "O"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 1 - 1;
         int col = 3 - 1;
@@ -211,12 +229,16 @@ public class XO01Test {
     
     @Test
     public void editTable_TwoOneCanEdit_shouldReturnTableHaveOInRowTwoColOne() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 2 - 1;
         int col = 1 - 1;
         
-        String[][] expected = {{"-", "-", "-"}, {"O", "-", "-"}, {"-", "-", "-"}};
+        String[][] expected = {{"-", "-", "-"}, 
+                               {"O", "-", "-"}, 
+                               {"-", "-", "-"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -225,7 +247,9 @@ public class XO01Test {
     
     @Test
     public void editTable_TwoOneCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"O", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"O", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 2 - 1;
         int col = 1 - 1;
@@ -239,12 +263,16 @@ public class XO01Test {
     
     @Test
     public void editTable_TwoTwoCanEdit_shouldReturnTableHaveOInRowTwoColTwo() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 2 - 1;
         int col = 2 - 1;
         
-        String[][] expected = {{"-", "-", "-"}, {"-", "O", "-"}, {"-", "-", "-"}};
+        String[][] expected = {{"-", "-", "-"}, 
+                               {"-", "O", "-"}, 
+                               {"-", "-", "-"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -253,7 +281,9 @@ public class XO01Test {
     
     @Test
     public void editTable_TwoTwoCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "O", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "O", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 2 - 1;
         int col = 2 - 1;
@@ -267,12 +297,16 @@ public class XO01Test {
     
     @Test
     public void editTable_TwoThreeCanEdit_shouldReturnTableHaveOInRowTwoColThree() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 2 - 1;
         int col = 3 - 1;
         
-        String[][] expected = {{"-", "-", "-"}, {"-", "-", "O"}, {"-", "-", "-"}};
+        String[][] expected = {{"-", "-", "-"}, 
+                               {"-", "-", "O"}, 
+                               {"-", "-", "-"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -281,7 +315,9 @@ public class XO01Test {
     
     @Test
     public void editTable_TwoThreeCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "O"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "O"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 2 - 1;
         int col = 3 - 1;
@@ -295,12 +331,16 @@ public class XO01Test {
     
     @Test
     public void editTable_ThreeOneCanEdit_shouldReturnTableHaveOInRowThreeColOne() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 3 - 1;
         int col = 1 - 1;
         
-        String[][] expected = {{"-", "-", "-"}, {"-", "-", "-"}, {"O", "-", "-"}};
+        String[][] expected = {{"-", "-", "-"}, 
+                               {"-", "-", "-"}, 
+                               {"O", "-", "-"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -309,7 +349,9 @@ public class XO01Test {
     
     @Test
     public void editTable_ThreeOneCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"O", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"O", "-", "-"}};
         XO01.round = 0;
         int row = 3 - 1;
         int col = 1 - 1;
@@ -323,12 +365,16 @@ public class XO01Test {
     
     @Test
     public void editTable_ThreeTwoCanEdit_shouldReturnTableHaveOInRowThreeColTwo() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 3 - 1;
         int col = 2 - 1;
         
-        String[][] expected = {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "O", "-"}};
+        String[][] expected = {{"-", "-", "-"}, 
+                               {"-", "-", "-"}, 
+                               {"-", "O", "-"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -337,7 +383,9 @@ public class XO01Test {
     
     @Test
     public void editTable_ThreeTwoCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "O", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "O", "-"}};
         XO01.round = 0;
         int row = 3 - 1;
         int col = 2 - 1;
@@ -351,12 +399,16 @@ public class XO01Test {
     
     @Test
     public void editTable_ThreeThreeCanEdit_shouldReturnTableHaveOInRowThreeColThree() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "-"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "-"}};
         XO01.round = 0;
         int row = 3 - 1;
         int col = 3 - 1;
         
-        String[][] expected = {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "O"}};
+        String[][] expected = {{"-", "-", "-"},
+                               {"-", "-", "-"}, 
+                               {"-", "-", "O"}};
         
         String[][] actual = XO01.editTable(row, col);
         
@@ -365,7 +417,9 @@ public class XO01Test {
     
     @Test
     public void editTable_ThreeThreeCantEdit_shouldReturnNull() {
-        XO01.table = new String[][] {{"-", "-", "-"}, {"-", "-", "-"}, {"-", "-", "O"}};
+        XO01.table = new String[][] {{"-", "-", "-"}, 
+                                     {"-", "-", "-"}, 
+                                     {"-", "-", "O"}};
         XO01.round = 0;
         int row = 3 - 1;
         int col = 3 - 1;
@@ -379,9 +433,114 @@ public class XO01Test {
     
     //checkWin test
     @Test
-    public void checkWin_TopFilled_shouldReturnTrue() {
-        XO01.table = new String[][] {{"O", "O", "O"}, {"X", "-", "X"}, {"-", "X", "-"}};
-        XO01.round = 0;
+    public void checkWin_HorizontalTopFilledO_shouldReturnTrue() {
+        XO01.table = new String[][] {{"O", "O", "O"}, 
+                                     {"X", "-", "-"}, 
+                                     {"-", "X", "-"}};
+        XO01.round = 4;
         
+        boolean expected = true;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void checkWin_HorizontalMiddleFilledO_shouldReturnTrue() {
+        XO01.table = new String[][] {{"X", "-", "-"}, 
+                                     {"O", "O", "O"}, 
+                                     {"-", "X", "-"}};
+        XO01.round = 4;
+        
+        boolean expected = true;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void checkWin_HorizontalBottomFilledO_shouldReturnTrue() {
+        XO01.table = new String[][] {{"X", "-", "-"}, 
+                                     {"-", "X", "-"}, 
+                                     {"O", "O", "O"}};
+        XO01.round = 4;
+        
+        boolean expected = true;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void checkWin_VerticalLeftFilledX_shouldReturnTrue() {
+        XO01.table = new String[][] {{"X", "-", "-"}, 
+                                     {"X", "-", "O"}, 
+                                     {"X", "O", "O"}};
+        XO01.round = 5;
+        
+        boolean expected = true;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void checkWin_VerticalMiddleFilledX_shouldReturnTrue() {
+        XO01.table = new String[][] {{"-", "X", "-"}, 
+                                     {"O", "X", "O"}, 
+                                     {"-", "X", "O"}};
+        XO01.round = 5;
+        
+        boolean expected = true;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void checkWin_VerticalRightFilledX_shouldReturnTrue() {
+        XO01.table = new String[][] {{"-", "-", "X"}, 
+                                     {"O", "-", "X"}, 
+                                     {"O", "O", "X"}};
+        XO01.round = 5;
+        
+        boolean expected = true;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void checkWin_DiagonalFilledO_shouldReturnTrue() {
+        XO01.table = new String[][] {{"O", "-", "X"}, 
+                                     {"-", "O", "X"}, 
+                                     {"-", "-", "O"}};
+        XO01.round = 4;
+        
+        boolean expected = true;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
+    }
+    
+    @Test
+    public void checkWin_AntiDiagonalFilledX_shouldReturnTrue() {
+        XO01.table = new String[][] {{"O", "O", "X"}, 
+                                     {"-", "X", "-"}, 
+                                     {"X", "-", "O"}};
+        XO01.round = 5;
+        
+        boolean expected = true;
+        
+        boolean actual = XO01.checkWin();
+        
+        assertEquals(expected, actual);
     }
 }
